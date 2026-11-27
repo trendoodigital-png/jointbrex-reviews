@@ -1,0 +1,30 @@
+# JointBrex Product Guide
+
+> Independent, affiliate-funded information page about JointBrex, a two-capsule daily dietary supplement marketed for joint mobility. Not the manufacturer or seller. Facts checked 28 November 2026.
+
+## Key facts
+- Format: capsules; the seller directs 2 capsules per day, ideally before a meal with a full glass of water.
+- Bottle size: 60 capsules, roughly a one-month supply.
+- Allergen: the seller states the formula contains crustacean shellfish derivatives.
+- No clinical trial of the finished product was found; the sales page's cited studies concern ingredients absent from the formula.
+- No Supplement Facts panel or per-ingredient amounts appear on the official website, and the bottle front reads "For Pain Relief From Muscle & Joint Injuries."
+- Listed ingredients: Turmeric (Curcumin); Boswellia Extract; Chondroitin Sulfate; Glucosamine Sulfate; Bromelain; MSM (Methylsulfonylmethane)
+- Package prices shown: 2 Bottle $79/bottle (Shipping Fee at Checkout), 3 Bottles $69/bottle (FREE US Shipping), 6 Bottles $49/bottle (FREE US Shipping)
+- Seller guarantee: 60 days (seller terms apply)
+- Retailer: BuyGoods
+
+## Main pages
+- [Home](https://jointbrex-reviews.vercel.app/): overview and product information
+- [Ingredients](https://jointbrex-reviews.vercel.app/#ingredients): published ingredients and amounts
+- [Comparison](https://jointbrex-reviews.vercel.app/#comparison): how to compare it with other supplements
+- [Pricing](https://jointbrex-reviews.vercel.app/#pricing): package options
+- [FAQ](https://jointbrex-reviews.vercel.app/#faq): 10 questions
+- [Sources](https://jointbrex-reviews.vercel.app/#sources): educational resources
+
+## Legal
+- [Privacy Policy](https://jointbrex-reviews.vercel.app/privacy-policy/)
+- [Terms of Use](https://jointbrex-reviews.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://jointbrex-reviews.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://jointbrex-reviews.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://jointbrex-reviews.vercel.app/shipping-policy/)
+- [Refund Policy](https://jointbrex-reviews.vercel.app/refund-policy/)
